@@ -1,0 +1,7 @@
+streamlit
+pandas
+pdfplumber
+python-docx
+pydantic
+python-dotenv
+openai>=1.30.0
