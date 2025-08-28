@@ -71,7 +71,6 @@ EVIDENCE_TYPES = ["AWARD","PRESS","PUB","PATENT","JUDGING","MEMBERSHIP","ORIGINA
 
 MAJOR_AWARD_RX = re.compile(r"\b(Nobel|Pulitzer|Oscar|Academy Award|Grammy|Emmy|Olympic|Fields Medal|Turing Award)\b", re.I)
 
-=
 def evidence_to_criteria_codes(visa_type: str, evidence: "Evidence") -> List[str]:
     codes: List[str] = []
     et = evidence.evidence_type

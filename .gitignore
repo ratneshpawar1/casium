@@ -3,6 +3,7 @@
 .env
 # data
 resumes.csv
+resume.csv
 data/
 !data/.gitkeep
 # misc
